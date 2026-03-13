@@ -10,14 +10,14 @@ import Stats from "./Stats";
 export default function HomePage() {
     return (
         <>
-            <Navbar/>
+            
             <Hero />
             <Award />
             <Stats />
             <Pricing />
             <Education />
             <OpenAccount/>
-            <Footer/> 
+             
         </>
 
     );
